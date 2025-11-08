@@ -1,0 +1,6 @@
+Date,Region,Channel,Revenue,Units_Sold,Conversion_Rate
+2025-01-01,North,Online,4500,120,3.2
+2025-01-01,South,Offline,3800,95,2.9
+2025-01-02,East,Online,5200,130,3.4
+2025-01-02,West,Offline,4100,100,3.0
+2025-01-03,North,Online,6000,140,3.5
